@@ -53,3 +53,6 @@ test_images/
 *.csv
 
 # PyInstaller specification (optional packaging configuration)
+# Allow application screenshots in GitHub
+!screenshots/
+!screenshots/*.png
