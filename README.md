@@ -46,6 +46,11 @@ AI_Digit_Recognition/
 ├── models/
 │   └── digit_cnn.pth
 │
+├── screenshots/
+│   ├── main-window.png
+│   ├── digit-prediction.png
+│   └── prediction-history.png
+│
 └── src/
     ├── dataset.py
     ├── digit_validator.py
@@ -113,7 +118,17 @@ The application loads this model to perform digit recognition.
 
 ## Application Screenshots
 
-Screenshots of the working application will be added here.
+### 1. Main Application Window
+
+![Main Application Window](screenshots/main-window.png)
+
+### 2. Digit Prediction
+
+![Digit Prediction](screenshots/digit-prediction.png)
+
+### 3. Prediction History
+
+![Prediction History](screenshots/prediction-history.png)
 
 ## Future Improvements
 
