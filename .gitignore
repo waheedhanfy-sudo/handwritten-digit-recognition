@@ -1,0 +1,55 @@
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Personal prediction data
+history/
+history_review/
+*.db
+*.sqlite
+*.sqlite3
+
+# Experimental models
+models/digit_validator.pth
+models/digit_ood_detector.pth
+
+# Keep the trained CNN
+!models/digit_cnn.pth
+
+# Build files
+build/
+dist/
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and logs
+.env
+.env.*
+*.log
+
+# Backup and experimental scripts
+app_backup.py
+compare_*.py
+diagnose_upload.py
+inspect_*.py
+review_history_images.py
+visualize_non_digit_preprocessing.py
+test_digit_validator.py
+test_non_digit_*.py
+
+# Dataset and temporary test images
+data/
+non_digit_images/
+test_images/
+
+# Diagnostic output files
+*.png
+*.csv
+
+# PyInstaller specification (optional packaging configuration)
